@@ -17,15 +17,13 @@
 ###   ●	Geometry instruments.
 
 ## PROCEDURE:
+
+### Virtual lab
 ###  Configuration diagram
-###  Assume scale 1:10
+###  Assume scale 1:1
 ###  1. Draw a horizontal line and locate C 
-###  2. At C, draw CB of length 20 mm inclined at 1200 
-###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/0e905314-0fc5-4e13-a513-67c95aced702)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/590ca17d-5a31-427c-816d-975478542bcd)
+###  2. At C, draw CB of length 100 mm inclined at 162°
+###  3. With B as centre, BA 40mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
 
 
 ## Velocity diagram
@@ -34,20 +32,16 @@
 ###  2. Draw the vector bc of length 100 mm, perpendicular to the crank CB from the configuration diagram 
 ###  3. At b, draw a projection line perpendicular to AB from the configuration diagram 
 ###  4. Draw a horizontal at c, meeting the projection from b at a. join ca to complete the velocity diagram.
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/23ca1772-5a92-4b8b-a8bc-e149da33d297)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/d1412f9a-dcab-4433-a9a5-b5d6d19257b9)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/b703f1f3-def1-4fd9-a9da-6b5c4d57b632)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
+###  5. Va =40 mm/s     ω3 =0.38rad/s Vba =38.34 mm/s  Vb =-7.62 mm/s
 
 ## Output
 
+<img width="971" height="640" alt="Screenshot 2026-12-02 155746" src="https://github.com/user-attachments/assets/ef90d2fb-1579-4ff8-b2e5-2257c760bf09" />
+<img width="828" height="362" alt="Screenshot 2026-12-02 155815" src="https://github.com/user-attachments/assets/00659887-a191-42e2-b8d5-19e15723dd75" />
 
-### Name:
-### Register Number: 
+
+### Name: Yuvethika V
+### Register Number: 26016105
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
